@@ -1,5 +1,5 @@
 vaapey-update 2
-version 1797957924
+version 1797962878
 flat https://github.com/vaapeytinho/luanr-new/releases/download/arquivos
 file 75e78713ff0c752c73d6da26fd6896834ae4a4f9b990b75c8353f966cf7d3cfe 2412032 VaapeyLauncher.exe
 file 3d3e9423e7a8fa4e7c74e3e7472fd34e0353f7691e01441f934f6050fbdd5ad1 26610 libs/fake-launcher.jar
@@ -770,7 +770,8 @@ file bb3a302a04fb068874bc05a9332bc53f0c2693d934826e72386ad3751a0928e5 979 run/ba
 file 62126ad636eb769ae8499108b8f74073c691ad298e812c2a3c45c902d447cf39 24052 run/backend/classes/FakeBackend.class
 file e9ba9899825e021587bf02314f24cdc85a7f73e91bdde35f4e87e5b6e6e144a8 19200 run/no-lunar-screens.jar
 file ef5b9666936f97aeea2cf1c5d88b73ae363f5fc7471c647b2a13b8c4546acf42 168783 run/vaapey-addon.jar
-file 799755e83f8991659555c4446f7c75c74b064a7784a0af42057fae4f90a16d22 2700606 run/vulkan/saida/vaapey-vulkan-agent.jar
+file 13dcf510f8ca1041fbad1597c2078444197059cdc50b87ce84af2fca4d20a665 1478266 run/vulkan/saida/minecraft-estrutura.jar
+file 025dae037d16f07a7ac227645e4f6c356cde133a0b44d57a7feec4a9d1454738 2700884 run/vulkan/saida/vaapey-vulkan-agent.jar
 file fb4201b5e3fbba02bcf7572d326f032144e3de7532c4bafd2b5ecb0f69fbad32 29552419 run/vulkan/saida/vaapey-vulkan.jar
 file ec595eada6c09211e46e54fe43c94d1733801bd9281b61d2957478a006be33ba 31712 run/webosr-compat.jar
 file f82f42699632347c6f63cb5957d3bccdecfc8b5af703b848700626b587d4ccad 33306 tools/fake-launcher/discovery.json
@@ -1529,4 +1530,4 @@ pack c142753ce073c9b53995cf6220b77ad013ca8879594e03d2fecb36226152af7b 112641213 
 pack d6f48eb5fb3c50084748f60b2e0978c7a5002a3e5faf109a7e25454912f2c07c 8841636 test_natives/windows test_natives-windows-d6f48eb5fb3c.zip
 pack dbf072ee3f6cbb8f7aabb1c06620e3c9d5336b1e7f4b0941335711bf6c378721 44248675 run/jdk run-jdk-dbf072ee3f6c.zip
 pack eda7e82be9ff17aac0fb8749160051449044fd1831415b0edc529ca92ca75bd8 13397233 libs/lunar-assets libs-lunar-assets-eda7e82be9ff.zip
-sig tNHYLZM88vOhjbWK9V8WdlUbhwXEUmzjGzv4WFvNcRN95v+4mBUmcHfVzB+Fv3aRLOxshuCgBlDqBzmMUgoJAA==
+sig Xt4ivrDshOUu2Sko2EkdQN/kp9hz+/O2QttxbbCYOknBk54yU0vMC5tsBBOQUvPy8uX3cX7NqBJV54Jp67pGCg==
